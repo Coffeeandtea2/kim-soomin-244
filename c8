@@ -1,0 +1,18 @@
+#!/bin/sh
+# Homework 1: ask the user for a name and print a welcome message.
+# If the user enters a name -> greet by that name.
+# If the user enters nothing (e.g. presses Ctrl-D without Enter) -> greet "tmpuser".
+#
+# Notes from the research questions:
+#  * The `read` builtin returns exit status 0 while it successfully reads a line,
+#    and a non-zero status when it hits end-of-file (no Enter pressed).
+#  * The trailing "\n" of echo is suppressed with `printf` (or `echo -n`),
+#    so the prompt and the user's input stay on the same line.
+
+printf "Enter your name: "
+if read name && [ -n "$name" ]; then
+    echo "Hello, $name!"
+else
+    echo
+    echo "Hello, tmpuser?"
+fi
