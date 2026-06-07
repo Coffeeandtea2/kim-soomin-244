@@ -1,4 +1,4 @@
-# HSE ACOS — Shell Scripts Homework hw7
+# HSE ACOS — Shell Scripts Homework hw6
 
 Solutions for the [Workshop: Shell Scripts](https://andrewt0301.github.io/hse-acos-course/part2os/06_Processes/bash.html) homework.
 
